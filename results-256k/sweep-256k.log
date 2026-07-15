@@ -1,0 +1,41 @@
+=== SWEEP START Wed Jul 15 10:27:26 AM CEST 2026 ===
+=== 10:27:26 DEPLOY A_tq_tp2_256k ===
+  memgate OK head=4G used/117G avail  worker=3G used/117G avail
+  mods: expert_bias fp32 + marlin repack gc applied both nodes
+  ray: 2 nodes
+10:49:32 API up -> warmup
+10:49:44 bench A_tq_tp2_256k
+11:32:34 done A_tq_tp2_256k
+=== 11:32:34 DEPLOY B_fp8_tp2_256k ===
+  memgate OK head=3G used/117G avail  worker=3G used/117G avail
+  mods: expert_bias fp32 + marlin repack gc applied both nodes
+  ray: 2 nodes
+11:58:33 API FAILED B_fp8_tp2_256k
+=== 11:58:34 DEPLOY C_tq_eager ===
+  memgate OK head=3G used/117G avail  worker=3G used/117G avail
+  mods: expert_bias fp32 + marlin repack gc applied both nodes
+  ray: 2 nodes
+12:21:12 API up -> warmup
+12:21:37 bench C_tq_eager
+13:09:01 done C_tq_eager
+=== 13:09:01 DEPLOY D_tq_mtp2_skip80 ===
+  memgate OK head=3G used/117G avail  worker=3G used/117G avail
+  mods: expert_bias fp32 + marlin repack gc applied both nodes
+  ray: 2 nodes
+13:34:55 API FAILED D_tq_mtp2_skip80
+=== 13:34:56 DEPLOY E_tq_pp2 ===
+  memgate OK head=3G used/117G avail  worker=3G used/117G avail
+  mods: expert_bias fp32 + marlin repack gc applied both nodes
+  ray: 2 nodes
+13:53:17 API up -> warmup
+13:53:35 bench E_tq_pp2
+14:39:50 done E_tq_pp2
+=== 14:39:50 DEPLOY F_tq_chunk16k ===
+  memgate OK head=5G used/116G avail  worker=3G used/117G avail
+  mods: expert_bias fp32 + marlin repack gc applied both nodes
+  ray: 2 nodes
+15:05:57 API FAILED F_tq_chunk16k
+=== 15:05:58 DEPLOY H_tq_nccl_dualrail ===
+  memgate OK head=7G used/114G avail  worker=3G used/117G avail
+  mods: expert_bias fp32 + marlin repack gc applied both nodes
+  ray: 2 nodes

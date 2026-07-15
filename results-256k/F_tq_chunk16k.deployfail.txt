@@ -1,0 +1,100 @@
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  48% Completed | 54/112 [09:34<10:13, 10.58s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  49% Completed | 55/112 [09:46<10:18, 10.85s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  50% Completed | 56/112 [09:54<09:24, 10.08s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  51% Completed | 57/112 [10:05<09:30, 10.37s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  52% Completed | 58/112 [10:20<10:33, 11.72s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  53% Completed | 59/112 [10:30<09:54, 11.22s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  54% Completed | 60/112 [10:40<09:31, 11.00s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  54% Completed | 61/112 [10:52<09:26, 11.10s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  55% Completed | 62/112 [11:06<10:12, 12.24s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  56% Completed | 63/112 [11:17<09:34, 11.72s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  57% Completed | 64/112 [11:28<09:14, 11.56s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  58% Completed | 65/112 [11:41<09:24, 12.01s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  59% Completed | 66/112 [11:55<09:42, 12.67s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  60% Completed | 67/112 [12:07<09:14, 12.33s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  61% Completed | 68/112 [12:18<08:49, 12.04s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  62% Completed | 69/112 [12:31<08:44, 12.19s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  62% Completed | 70/112 [12:47<09:22, 13.40s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  63% Completed | 71/112 [12:57<08:20, 12.22s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  64% Completed | 72/112 [13:11<08:33, 12.85s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  65% Completed | 73/112 [13:23<08:17, 12.75s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  66% Completed | 74/112 [13:36<07:59, 12.62s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  67% Completed | 75/112 [13:47<07:31, 12.20s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  68% Completed | 76/112 [14:01<07:43, 12.86s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  69% Completed | 77/112 [14:13<07:15, 12.44s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  70% Completed | 78/112 [14:24<06:46, 11.95s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  71% Completed | 79/112 [14:35<06:27, 11.74s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  71% Completed | 80/112 [14:50<06:52, 12.89s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  72% Completed | 81/112 [15:02<06:23, 12.38s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  73% Completed | 82/112 [15:10<05:34, 11.16s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  74% Completed | 83/112 [15:20<05:16, 10.92s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  75% Completed | 84/112 [15:33<05:24, 11.58s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  76% Completed | 85/112 [15:43<05:00, 11.13s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  77% Completed | 86/112 [15:55<04:48, 11.11s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  78% Completed | 87/112 [16:06<04:40, 11.21s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  79% Completed | 88/112 [16:19<04:38, 11.62s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  79% Completed | 89/112 [16:30<04:23, 11.46s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  80% Completed | 90/112 [16:46<04:42, 12.86s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  81% Completed | 91/112 [17:00<04:36, 13.17s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  82% Completed | 92/112 [17:11<04:12, 12.60s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  83% Completed | 93/112 [17:21<03:46, 11.94s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  84% Completed | 94/112 [17:36<03:50, 12.81s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  85% Completed | 95/112 [17:48<03:32, 12.49s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  86% Completed | 96/112 [17:58<03:10, 11.88s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  87% Completed | 97/112 [18:08<02:46, 11.11s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  88% Completed | 98/112 [18:19<02:37, 11.25s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  88% Completed | 99/112 [18:30<02:25, 11.19s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  89% Completed | 100/112 [18:43<02:20, 11.71s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  90% Completed | 101/112 [18:58<02:17, 12.50s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  91% Completed | 102/112 [19:09<02:02, 12.20s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  92% Completed | 103/112 [19:20<01:47, 11.94s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  93% Completed | 104/112 [19:34<01:40, 12.51s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  94% Completed | 105/112 [19:47<01:27, 12.52s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  95% Completed | 106/112 [19:56<01:08, 11.47s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  96% Completed | 107/112 [20:06<00:54, 10.97s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  96% Completed | 108/112 [20:18<00:45, 11.43s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  97% Completed | 109/112 [20:29<00:33, 11.26s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  98% Completed | 110/112 [20:35<00:19,  9.75s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards:  99% Completed | 111/112 [20:37<00:07,  7.23s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards: 100% Completed | 112/112 [20:37<00:00,  5.11s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) Loading safetensors checkpoint shards: 100% Completed | 112/112 [20:37<00:00, 11.05s/it]
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) 
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m WARNING 07-15 12:41:59 [worker_base.py:300] Missing `shared_worker_lock` argument from executor. This argument is needed for mm_processor_cache_type='shm'.
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker pid=418) INFO 07-15 12:42:00 [parallel_state.py:1422] world_size=2 rank=1 local_rank=0 distributed_init_method=tcp://10.0.0.1:35643 backend=nccl
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) INFO 07-15 12:42:03 [pynccl.py:113] vLLM is using nccl==2.30.5
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker pid=418) WARNING 07-15 12:42:08 [symm_mem.py:66] SymmMemCommunicator: Device capability 12.1 not supported, communicator is not available.
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker pid=418) WARNING 07-15 12:42:08 [custom_all_reduce.py:91] Custom allreduce is disabled because this process group spans across nodes.
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m WARNING 07-15 12:42:00 [worker_base.py:300] Missing `shared_worker_lock` argument from executor. This argument is needed for mm_processor_cache_type='shm'.
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) INFO 07-15 12:42:00 [parallel_state.py:1422] world_size=2 rank=0 local_rank=0 distributed_init_method=tcp://10.0.0.1:35643 backend=nccl
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) INFO 07-15 12:42:08 [cuda_communicator.py:232] Using ['PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['NCCL_SYMM_MEM', 'QUICK_REDUCE', 'FLASHINFER', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) INFO 07-15 12:42:12 [cuda_communicator.py:232] Using ['PYNCCL'] all-reduce backends (in dispatch order) for group 'ep:0' out of potential backends: ['NCCL_SYMM_MEM', 'QUICK_REDUCE', 'FLASHINFER', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) INFO 07-15 12:42:12 [parallel_state.py:1735] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0, EPLB rank N/A
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:42:12 [cuda.py:378] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:42:12 [flash_attn.py:636] Using FlashAttention version 2
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:42:12 [nvfp4.py:326] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'EMULATION'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:42:12 [cuda.py:378] Using TURBOQUANT attention backend out of potential backends: ['TURBOQUANT'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) INFO 07-15 12:42:12 [topk_topp_sampler.py:45] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 12:42:13 [gpu_model_runner.py:5037] Starting to load model /models/Hy3-NVFP4...
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) WARNING 07-15 12:42:08 [symm_mem.py:66] SymmMemCommunicator: Device capability 12.1 not supported, communicator is not available.
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker pid=1184) WARNING 07-15 12:42:08 [custom_all_reduce.py:91] Custom allreduce is disabled because this process group spans across nodes.
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:42:15 [weight_utils.py:922] Filesystem type for checkpoints: EXT4. Checkpoint size: 157.95 GiB. Available RAM: 31.75 GiB.
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:42:15 [weight_utils.py:952] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre) and the checkpoint size (157.95 GiB) exceeds 90% of available RAM (31.75 GiB).
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker pid=418) INFO 07-15 12:42:12 [parallel_state.py:1735] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 1, EP rank 1, EPLB rank N/A
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 12:42:13 [cuda.py:378] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 12:42:13 [flash_attn.py:636] Using FlashAttention version 2
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 12:42:13 [nvfp4.py:326] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'EMULATION'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 12:42:14 [cuda.py:378] Using TURBOQUANT attention backend out of potential backends: ['TURBOQUANT'].
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 12:42:29 [weight_utils.py:922] Filesystem type for checkpoints: EXT4. Checkpoint size: 157.95 GiB. Available RAM: 24.37 GiB.
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 12:42:29 [weight_utils.py:952] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre) and the checkpoint size (157.95 GiB) exceeds 90% of available RAM (24.37 GiB).
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:45:22 [default_loader.py:397] Loading weights took 186.39 seconds
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) WARNING 07-15 12:45:22 [compressed_tensors_moe_w4a4_nvfp4.py:193] w1_weight_global_scale must match w3_weight_global_scale. Accuracy may be affected.
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) WARNING 07-15 12:45:22 [marlin_utils_fp4.py:304] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:45:23 [nvfp4.py:537] Using MoEPrepareAndFinalizeNoDPEPModular
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) INFO 07-15 12:45:59 [gpu_model_runner.py:5132] Model loading took 78.22 GiB memory and 227.058785 seconds
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 13:03:06 [default_loader.py:397] Loading weights took 1237.28 seconds
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) WARNING 07-15 13:03:08 [compressed_tensors_moe_w4a4_nvfp4.py:193] w1_weight_global_scale must match w3_weight_global_scale. Accuracy may be affected.
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) WARNING 07-15 13:03:08 [marlin_utils_fp4.py:304] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 13:03:10 [nvfp4.py:537] Using MoEPrepareAndFinalizeNoDPEPModular
+(EngineCore pid=962) [36m(RayWorkerProc pid=1184)[0m (Worker_TP0 pid=1184) INFO 07-15 13:05:07 [gpu_model_runner.py:5132] Model loading took 78.22 GiB memory and 1373.357773 seconds(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) /usr/local/lib/python3.12/dist-packages/torch/_inductor/compile_fx.py:320: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418)   warnings.warn(
+(EngineCore pid=962) [36m(RayWorkerProc pid=418, ip=10.0.0.2)[0m (Worker_TP1 pid=418) [rank1]:W0715 13:05:31.930000 418 torch/_inductor/utils.py:1717] Not enough SMs to use max_autotune_gemm mode

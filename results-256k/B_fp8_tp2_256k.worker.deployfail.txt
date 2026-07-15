@@ -1,0 +1,30 @@
+
+==========
+== vLLM ==
+==========
+
+NVIDIA Release 26.06 (build 348723378)
+vLLM Version 0.22.1+7b9cb5b7
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: CUDA Forward Compatibility mode ENABLED.
+  Using CUDA 13.3 driver version 610.43.02 with kernel driver version 580.159.03.
+  See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+
+2026-07-15 09:33:19,652	INFO scripts.py:1231 -- [37mLocal node IP[39m: [1m10.0.0.2[22m
+2026-07-15 09:33:20,868	SUCC scripts.py:1247 -- [32m--------------------[39m
+2026-07-15 09:33:20,868	SUCC scripts.py:1248 -- [32mRay runtime started.[39m
+2026-07-15 09:33:20,868	SUCC scripts.py:1249 -- [32m--------------------[39m
+2026-07-15 09:33:20,868	INFO scripts.py:1251 -- To terminate the Ray runtime, run
+2026-07-15 09:33:20,868	INFO scripts.py:1252 -- [1m  ray stop[22m
+2026-07-15 09:33:20,868	INFO scripts.py:1262 -- [36m[1m--block[22m[39m
+2026-07-15 09:33:20,868	INFO scripts.py:1263 -- This command will now block forever until terminated by a signal.
+2026-07-15 09:33:20,868	INFO scripts.py:1266 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-07-15 09:33:20,868	INFO scripts.py:1271 -- Process exit logs will be saved to: [1m/tmp/ray/session_2026-07-15_09-33-09_929473_198/logs/ray_process_exit.log[22m[26m

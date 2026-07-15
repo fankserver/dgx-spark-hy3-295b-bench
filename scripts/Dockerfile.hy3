@@ -1,0 +1,3 @@
+FROM nvcr.io/nvidia/vllm:26.06-py3
+# Stock NGC vLLM image ships no Ray; multi-node TP needs it.
+RUN pip install --no-cache-dir "ray[default]==2.56.0"
