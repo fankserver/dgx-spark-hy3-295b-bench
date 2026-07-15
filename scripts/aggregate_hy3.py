@@ -12,8 +12,8 @@ import matplotlib.pyplot as plt
 
 # label -> human-readable config knobs (for tables)
 CONFIG_META = {
-    "A_tq_tp2_256k":      dict(kv="turboquant_k8v4", spec="none", parallel="TP=2", graphs="on",  chunk=8192,  pc="on"),
-    "B_fp8_tp2_256k":     dict(kv="fp8_e4m3",        spec="none", parallel="TP=2", graphs="on",  chunk=8192,  pc="on"),
+    "A_tq_tp2":      dict(kv="turboquant_k8v4", spec="none", parallel="TP=2", graphs="on",  chunk=8192,  pc="on"),
+    "B_fp8_tp2":     dict(kv="fp8_e4m3",        spec="none", parallel="TP=2", graphs="on",  chunk=8192,  pc="on"),
     "C_tq_eager":         dict(kv="turboquant_k8v4", spec="none", parallel="TP=2", graphs="off (eager)", chunk=8192, pc="on"),
     "D_tq_mtp2_skip80":   dict(kv="turboquant_k8v4 (skip L80)", spec="MTP n=2", parallel="TP=2", graphs="on", chunk=8192, pc="on"),
     "E_tq_pp2":           dict(kv="turboquant_k8v4", spec="none", parallel="PP=2", graphs="on",  chunk=8192,  pc="on"),

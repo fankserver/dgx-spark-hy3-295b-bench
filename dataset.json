@@ -1,6 +1,13 @@
 {
   "A_tq_tp2": {
-    "meta": {},
+    "meta": {
+      "kv": "turboquant_k8v4",
+      "spec": "none",
+      "parallel": "TP=2",
+      "graphs": "on",
+      "chunk": 8192,
+      "pc": "on"
+    },
     "pc_enabled": false,
     "version": "0.4.0",
     "rows": [
@@ -133,7 +140,14 @@
     ]
   },
   "B_fp8_tp2": {
-    "meta": {},
+    "meta": {
+      "kv": "fp8_e4m3",
+      "spec": "none",
+      "parallel": "TP=2",
+      "graphs": "on",
+      "chunk": 8192,
+      "pc": "on"
+    },
     "pc_enabled": false,
     "version": "0.4.0",
     "rows": [
