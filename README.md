@@ -136,6 +136,12 @@ python3 scripts/aggregate_hy3.py results .
 
 ## Caveats
 
+**Context depths are gpt2-approximate, not exact Hy3 tokens.** `llama-benchy` resolves its tokenizer
+from the `--model` name against HuggingFace; ours is the local `--served-model-name hy3`, so it logs
+`Falling back to 'gpt2' tokenizer as approximation` and builds each context with gpt2 tokenization.
+The depth axis is therefore nominal. This applies **identically to all 7 configs**, so every
+comparison here is unaffected — only the absolute depth labels are approximate.
+
 Single-stream (concurrency=1), `--max-num-seqs 2`; `runs=2`, so ±2% run-to-run noise (measured).
 Numbers are specific to this exact image/checkpoint/hardware/date, and **are not directly comparable
 to joeynyc's** — they ran a from-source build at GMU 0.88; we run stock NGC at 0.85. drowzeys
