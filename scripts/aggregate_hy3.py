@@ -175,6 +175,7 @@ def main():
                 "Decode tok/s by config across context depths", os.path.join(gdir, "decode_grouped.png"))
     grouped_bar(data, pick, "ttft_ms", "TTFT (ms)",
                 "TTFT by config across context depths", os.path.join(gdir, "ttft_grouped.png"))
+    # No prefix-caching pass was run for this sweep (see comparison.md §8), so these stay empty.
     pc_md = analyze_prefix_caching(results_dir, data, gdir)
     prefix = read_prefix_probe(results_dir)
 

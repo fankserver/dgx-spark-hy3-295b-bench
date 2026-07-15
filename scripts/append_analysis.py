@@ -28,8 +28,16 @@ md += ["", "Turboquant collapses **-83%** from 0->65K (19.58 -> 3.39); fp8 degra
 "**This also resolves joeynyc's own numbers.** Their FINDINGS §8 reports 9.4 tok/s at 191K depth and "
 "explicitly labels it the *\"fp8 KV era\"*. Their deep-context evidence was collected on fp8; the "
 "shipped default is turboquant, chosen on short-prompt benchmarks. Our fp8 curve (11.59 @65K) is "
-"consistent with their 9.4 @191K. **For long-context or agent work - the exact use case joeynyc "
-"recommends turboquant for - fp8 is the better default on this hardware.**\n",
+"consistent with their 9.4 @191K.\n",
+"### The boundary: what turboquant is actually for\n",
+"fp8 is **not** strictly better. Its KV pool holds **234,304 tokens** vs turboquant's **286,208**, so "
+"**fp8 cannot serve beyond ~234K context at all**, while turboquant reaches the model's full 256K "
+"(and is the only KV dtype that boots there on this hardware - see the admission-floor table in the "
+"README). joeynyc's choice buys *reach*, not speed.\n",
+"So the honest statement is: **for every context fp8 can hold, fp8 is faster at every depth we "
+"measured - up to 3.4x at 65K.** For the 128K target here, and for anything up to ~234K, fp8 is the "
+"better default. Above ~234K, turboquant is the only option. Our depths stop at 65,536; neither dtype "
+"was measured above that.\n",
 "## 2. CUDA graphs: 2.3x at ctx 0, irrelevant past 16K\n",
 "Three repos disagreed: joeynyc says graphs win; tonyd2wild ships `--enforce-eager` claiming +25%; "
 "drowzeys says graphs *livelock* with marlin MoE on sm_121a. All three were measuring different regimes.\n",
@@ -98,8 +106,16 @@ md += ["", "**Every point is inside the +/-2% noise floor.** Spreading allreduce
 "fp8 at depth, on evidence they never collected), the **dual-rail QP experiment does nothing**, and **the "
 "config as published cannot run on a stock NGC image** (no Ray; GMU 0.88 OOMs; NVFP4 marlin repack OOM-kills "
 "the worker without drowzeys' layering trick).\n",
-"**Recommended config on this hardware:** joeynyc's baseline with **`--kv-cache-dtype fp8_e4m3`** instead of "
-"turboquant, at **GMU 0.85**, CUDA graphs **on**, TP=2 - accepting 234,304 KV tokens (128K context at 1.79x "
-"headroom) in exchange for **11.59 tok/s at 65K instead of 3.39**.\n"]
+"**Recommended config on this hardware (for <=128K work):** joeynyc's baseline with "
+"**`--kv-cache-dtype fp8_e4m3`** instead of turboquant, at **GMU 0.85**, CUDA graphs **on**, TP=2 - "
+"accepting a 234,304-token KV pool (128K context at 1.79x headroom) in exchange for **11.59 tok/s at 65K "
+"instead of 3.39**. **Keep joeynyc's turboquant default only if you need >234K context**, and accept the "
+"decode cost that comes with it.\n",
+"## 8. Not measured: prefix caching\n",
+"The qwen3.5-122b sibling repo's headline was prefix caching (6-21x lower TTFT on reused context). "
+"**This sweep does not measure it.** Prefix caching is *enabled* in all 7 configs, but we did not run "
+"llama-benchy's two-step `--enable-prefix-caching` pass, so there is no cold-vs-cached comparison and no "
+"`prefix_cache_ttft.png`. The 98 data points are the 7x14 cold context sweep only. For a multi-turn agent "
+"with a stable prefix, the TTFT numbers here are worst-case.\n"]
 open(os.path.join(root, 'comparison.md'), 'a').write("\n".join(md))
 print("appended analysis")

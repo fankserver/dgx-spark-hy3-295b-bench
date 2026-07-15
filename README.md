@@ -10,12 +10,20 @@ on a **stock NGC image**, cross-referenced against
 **[drowzeys](https://github.com/drowzeys/keys-vLLm-0.25.0-Optimized-Tencent-Hy3-299B-NVFP4-MTP2-TurboQuant-KV-256K-2x-DGX-Spark)**
 and **[tonyd2wild](https://github.com/tonyd2wild/Hy3-295B-NVFP4-MTP-2x-DGX-Spark)**.
 
-**Headline:** the upstream default (`turboquant_k8v4` KV) is **the wrong choice for long context**.
-It matches fp8 at zero depth and then collapses: by 65K, **fp8 is 3.4× faster** (11.59 vs 3.39
-tok/s). Turboquant buys +22% KV capacity and forces the engine off FlashAttention 3 onto FA2 — a
-penalty that compounds with depth. joeynyc's own deep-context number (9.4 tok/s @191K) is labelled
-in their FINDINGS §8 as the *"fp8 KV era"* — **their shipped default was never deep-context
-benchmarked**. See [`comparison.md`](comparison.md) for the full analysis.
+**Headline:** the upstream default (`turboquant_k8v4` KV) **costs up to 3.4× decode speed for context
+you probably aren't using**. It matches fp8 at zero depth and then collapses — by 65K, **fp8 is 3.4×
+faster** (11.59 vs 3.39 tok/s) — because turboquant forces the engine off FlashAttention 3 onto FA2,
+a penalty that compounds with depth. joeynyc's own deep-context number (9.4 tok/s @191K) is labelled
+in their FINDINGS §8 as the *"fp8 KV era"*: **their shipped default was never deep-context
+benchmarked**.
+
+**The boundary matters, and it is what turboquant is actually for.** fp8's KV pool holds **234,304
+tokens** vs turboquant's **286,208** — so fp8 simply *cannot serve beyond ~234K context*, while
+turboquant reaches the model's full 256K. Below that ceiling, fp8 wins at every depth we measured.
+So: **fp8 is the better default for ≤128K work (and anything ≤~234K); turboquant is only justified
+if you genuinely need >234K reach**, and it is the only KV dtype that boots at 256K on this hardware.
+Our depths stop at 65K — we have not measured either dtype above that. See
+[`comparison.md`](comparison.md) for the full analysis.
 
 ## Environment
 
@@ -59,7 +67,7 @@ Same model and checkpoint throughout; each config changes **one knob** from the 
 
 | finding | evidence |
 |---|---|
-| **fp8 ≫ turboquant at depth** | 3.39 → **11.59** tok/s @65K (**+242%**). Contradicts joeynyc's "same decode speed". |
+| **fp8 ≫ turboquant at depth — up to ~234K context** | 3.39 → **11.59** tok/s @65K (**+242%**). Contradicts joeynyc's "same decode speed". But fp8's pool caps at 234,304 tokens, so turboquant is still required above that. |
 | **CUDA graphs: 2.3× at ctx 0, nothing past 16K** | A 19.58 vs C 8.62 @0; 8.41 vs 8.11 @16K. Both camps were right about different regimes. |
 | **TP=2 > PP=2 everywhere** | ~20–25% (14.76 vs 19.58 @0). Confirms joeynyc (they measured 16%). |
 | **Dual-rail NCCL QP spread does nothing** | H vs A within ±2% at every depth. joeynyc left this untested; now measured. |
@@ -105,7 +113,7 @@ skip-layers-80; **that did not reproduce here** — D completed all 14 depths cl
 
 - [`comparison.md`](comparison.md) — verdict, per-config analysis, tables, graphs
 - [`dataset.csv`](dataset.csv) / [`dataset.json`](dataset.json) — every datapoint (7 configs × 14 depths = **98**)
-- `graphs/` — decode/TTFT/prefill vs context, grouped bars
+- `graphs/` — decode/TTFT/prefill vs context, grouped bars. `decode_vs_context_no_mtp.png` excludes `D` (whose invalid spikes compress the axis) and is the clearest view of the fp8-vs-turboquant result
 - `results/` — raw `llama-benchy` JSON per config + sweep log
 - `results-256k/` — the 256K run (A/C/E only; B/D/F could not boot — see above)
 - `scripts/` — driver, profile generator, aggregation, and the three in-container mods
